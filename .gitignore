@@ -1,0 +1,9 @@
+# pine-tower/notebooks
+lazy-lock.json
+.DS_Store
+*.bak
+build/
+.vscode/
+.env.local
+.cache/
+Thumbs.db
